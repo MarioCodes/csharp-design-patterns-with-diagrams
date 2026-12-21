@@ -1,30 +1,19 @@
-using builderPattern.builder;
-using builderPattern.entity;
-using System;
+using bridgePattern.colors;
+using bridgePattern.shapes;
+using bridgePattern.shapes.abstraction;
 
-namespace builder
+namespace bridgePattern
 {
     public class Program
     {
         public static void Main(string[] args)
         {
-            var director = new Director();
+            // 2 shapes x 2 colors without 4 classes. a new color or shape is just one more class
+            Shape redCircle = new Circle(new RedColor());
+            redCircle.Draw();
 
-            var builder = new CarBuilder();
-            director.ConstructSportsCar(builder);
-            Car car = builder.GetProduct();
-            Console.WriteLine(car.ToString);
-
-            var manualBuilder = new CarManualBuilder();
-            director.ConstructSportsCar(manualBuilder);
-
-            /*
-             * The final product is often retrieved from a builder
-             * since the director isn't aware of concrete
-             * builders and products
-             */
-            Manual manual = manualBuilder.GetProduct();
+            Shape blueSquare = new Square(new BlueColor());
+            blueSquare.Draw();
         }
-
     }
 }

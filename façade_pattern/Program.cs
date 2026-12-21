@@ -1,6 +1,6 @@
-using System;
-using façadePattern.abstracted;
-using façadePattern.façade;
+ï»¿using System;
+using faÃ§adePattern.abstracted;
+using faÃ§adePattern.faÃ§ade;
 
 namespace adapter
 {

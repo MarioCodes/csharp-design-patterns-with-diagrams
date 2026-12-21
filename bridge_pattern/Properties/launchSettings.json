@@ -1,6 +1,6 @@
 ﻿{
   "profiles": {
-    "builderPattern": {
+    "bridgePattern": {
       "commandName": "Project",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
