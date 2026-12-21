@@ -1,14 +1,4 @@
 # Template Method Pattern
-## Old Desc
-
-We decouple the behaviour from the class. The duck doesn't know implementation details about how to fly. This behaviour lives in a separate class - one that implements this behavior's interface. (IFlyBehavior - FlyWithWings).
-This behavior may be changed at runtime!
-
-The key is that a Duck delegates its flying behavior, instead of using defined flying methods inside its class. 
-
----
-
-## New desc
 Define el esqueleto de un algoritmo defiriendo algunos pasos a sus subclases. Permite a las subclases redefinir algunos pasos del algoritmo sin cambiar la estructura interna del mismo.  
 
 There's a version with a *hook* where it's possible to hide or omit parts of the algorithm depending on the subclass. 

@@ -69,7 +69,7 @@ public class Square : Shape
   
   public override void Draw()
   {
-    Console.WriteLine("Drawing Circle");
+    Console.WriteLine("Drawing Square");
     color.ApplyColor();
   }
 }

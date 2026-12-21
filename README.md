@@ -2,10 +2,10 @@
 
 [![C#](https://img.shields.io/badge/C%23-12.0-239120?logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-[![License: MIT](https://img.shields.io/badge/License-GPL.3.0-yellow.svg)](LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 
-A hands-on collection of Gang of Four design patterns implemented in C# with Exalidraw diagrams and examples.  
+A hands-on collection of Gang of Four design patterns implemented in C# with Excalidraw diagrams and examples.  
 Perfect for .NET developers preparing for interviews, studying software architecture, or looking for clean, copy-paste-ready pattern implementations.  
 
 
@@ -51,8 +51,8 @@ Perfect for .NET developers preparing for interviews, studying software architec
 
 ## ⚡ Quick Start
 ~~~ bash
-git clone https://github.com/MarioCodes/csharp-design-patterns.git
-cd csharp-design-patterns
+git clone https://github.com/MarioCodes/csharp-design-patterns-with-diagrams.git
+cd csharp-design-patterns-with-diagrams
 ~~~
 
 Open any pattern folder in Visual Studio or VS Code and run the examples. 
@@ -93,7 +93,7 @@ Just fork, make your changes, and submit a PR.
 
 ## 📄 License
  
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the GPL-3.0 License. See the [LICENSE](LICENSE) file for details.
  
 ---
  
